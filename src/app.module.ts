@@ -10,9 +10,9 @@ import { UserModule } from './user/user.module';
       type: 'postgres',
       host: 'localhost',
       port: 5432,
-      username: 'YOUR_DB_USERNAME',
-      password: 'YOUR_DB_PASSWORD',
-      database: 'YOUR_DB_NAME',
+      username: 'postgres',
+      password: 'root',
+      database: 'postgres',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true, // dev me true, prod me false
     }),
